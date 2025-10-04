@@ -1,0 +1,84 @@
+{
+  "practices": [
+    {
+      "title": "Breath Ladder",
+      "minutes": 4,
+      "modality": "Breath",
+      "desc": "Inhale 3, exhale 4 for one minute; inhale 4, exhale 5 for one minute; repeat.",
+      "tags": [
+        "Calm",
+        "Focus"
+      ],
+      "feelings": [
+        "Anxious",
+        "Stressed"
+      ]
+    },
+    {
+      "title": "Body Scan Mini",
+      "minutes": 5,
+      "modality": "Mindfulness",
+      "desc": "Scan from toes to head and name sensations without judging.",
+      "tags": [
+        "Reset",
+        "Sleep"
+      ],
+      "feelings": [
+        "Overwhelmed",
+        "Tired"
+      ]
+    },
+    {
+      "title": "Text A Friend",
+      "minutes": 2,
+      "modality": "Connection",
+      "desc": "Send a quick check-in to someone you trust.",
+      "tags": [
+        "Support"
+      ],
+      "events": [
+        "Friends",
+        "Online"
+      ],
+      "feelings": [
+        "Lonely",
+        "Sad"
+      ]
+    },
+    {
+      "title": "Room Reset",
+      "minutes": 6,
+      "modality": "Environment",
+      "desc": "Tidy a micro-area: desk surface only. Put on one song and move.",
+      "tags": [
+        "Action"
+      ],
+      "feelings": [
+        "Numb",
+        "Unmotivated"
+      ]
+    }
+  ],
+  "feelings": [
+    "Anxious",
+    "Stressed",
+    "Worried",
+    "Sad",
+    "Lonely",
+    "Angry",
+    "Overwhelmed",
+    "Tired",
+    "Numb",
+    "Guilty",
+    "Embarrassed",
+    "Jealous",
+    "Frustrated",
+    "Bored",
+    "Confused",
+    "Excited",
+    "Hopeful",
+    "Calm",
+    "Curious",
+    "Motivated"
+  ]
+}
